@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GUNSS — premium automation tools, desktop applications, and security projects." />
+  <meta name="theme-color" content="#080808" />
+  <title>GUNSS — Automation, thoughtfully engineered.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>#particle-canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.65}</style>
+</head>
+<body>
+  <div class="cursor-dot" aria-hidden="true"></div><div class="cursor-ring" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true"><canvas id="particle-canvas"></canvas><i></i><i></i><i></i><div class="grid"></div></div>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="GUNSS home">GUNSS<span>.</span></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links"><a href="#top">Home</a><a href="#projects">Projects</a><a href="#premium">Premium</a><a href="#support">Support</a><a data-setting="discord" target="_blank" rel="noreferrer">Discord</a><a data-setting="github" target="_blank" rel="noreferrer">GitHub</a></div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero container" aria-labelledby="hero-title">
+      <p class="eyebrow reveal">Independent software studio</p>
+      <h1 id="hero-title" class="reveal">GUNSS<span class="red">.</span></h1>
+      <p class="hero-copy reveal">Building <span id="typed" aria-label="automation tools"></span><span class="caret">|</span> that feel effortless.</p>
+      <p class="hero-description reveal">A curated collection of automation tools, desktop applications, and carefully engineered security projects.</p>
+      <div class="hero-actions reveal"><a class="button button-primary" href="#projects">Browse projects <b>↗</b></a><a class="button button-quiet" data-setting="discord" target="_blank" rel="noreferrer">Join Discord <b>↗</b></a></div>
+      <div class="stats reveal" id="stats" aria-label="GUNSS statistics"></div>
+      <div class="scroll-hint reveal"><span></span> Scroll to explore</div>
+    </section>
+    <section class="section container" id="projects" aria-labelledby="projects-title">
+      <div class="section-head reveal"><div><p class="eyebrow">Selected work</p><h2 id="projects-title">Built for the<br><em>everyday edge.</em></h2></div><p>Small, focused software that removes friction from the work that matters.</p></div>
+      <div class="project-grid" id="projects-grid" aria-live="polite"></div>
+    </section>
+    <section class="section container premium-section" id="premium" aria-labelledby="premium-title">
+      <div class="section-head reveal"><div><p class="eyebrow">Private releases</p><h2 id="premium-title">A quieter kind<br>of <em>premium.</em></h2></div><p>Purpose-built releases for people who prefer a little more capability.</p></div>
+      <div class="premium-grid" id="premium-grid" aria-live="polite"></div>
+    </section>
+    <section class="support-wrap" id="support"><div class="section support container reveal"><div><p class="eyebrow">Keep it moving</p><h2>Support independent<br><em>development.</em></h2><p>GUNSS stays focused, independent, and open wherever possible—thanks to people like you.</p></div><div class="support-actions"><a class="button button-primary" data-setting="support" target="_blank" rel="noreferrer">Buy me a coffee <b>↗</b></a><button class="button button-quiet" id="upi-button">Copy UPI ID <b>⧉</b></button><a class="text-link" data-setting="github" target="_blank" rel="noreferrer">Sponsor on GitHub <span>↗</span></a></div></div></section>
+  </main>
+  <footer class="footer container"><a class="brand" href="#top">GUNSS<span>.</span></a><p>© <span id="year"></span> GUNSS. Made with intent.</p><div><a data-setting="github" target="_blank" rel="noreferrer">GitHub</a><a data-setting="discord" target="_blank" rel="noreferrer">Discord</a><span id="site-version">v1.0</span></div></footer>
+  <div class="toast" role="status" aria-live="polite">UPI ID copied</div>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+[
+  {"title":"Private","description":"Limited-run tooling made for a small circle of builders.","features":["Early access","Direct feedback channel","Private updates"],"icon":"◇","link":"#support"},
+  {"title":"Premium","description":"More control, more polish, and features designed for serious daily use.","features":["Expanded workflows","Priority support","Lifetime updates"],"icon":"✦","link":"#support"},
+  {"title":"Coming soon","description":"The next set of GUNSS releases is currently taking shape.","features":["Carefully scoped","Built in public","Worth the wait"],"icon":"◌","link":"#support"}
+]
